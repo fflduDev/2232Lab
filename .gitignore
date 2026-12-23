@@ -1,0 +1,27 @@
+# Build output (Gradle, Eclipse, VS Code, IntelliJ)
+build/
+.gradle/
+bin/
+out/
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+.factorypath
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Only needed to rebuild the site
+frontend/node_modules/
+
+# Mac and Windows
+.DS_Store
+Thumbs.db
